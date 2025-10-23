@@ -3,7 +3,7 @@
 ## Objetivo: 
 O objetivo deste site é apresentar um portfólio com uma breve introdução sobre mim, destacando minhas experiências, habilidades e conhecimentos na área de Tecnologia da Informação.
 
-## S (específico) : Criar um portfólio que mostre minhas competências, projetos e experiências, de forma clara e acessível para qualquer público interessado.
+## S ## (específico) : Criar um portfólio que mostre minhas competências, projetos e experiências, de forma clara e acessível para qualquer público interessado.
 
 ## M (mensurável): Monitorar o número de visitantes e o tempo de permanência no site usando Google Analytics, avaliando o interesse e engajamento do público-alvo..
 
