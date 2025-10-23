@@ -53,8 +53,18 @@ Restrição de tecnologias: o desenvolvimento deverá ser realizado exclusivamen
 **Plano de testes:** documento que apresenta os dados dos testes realizados e o respectivo relatório final, comprovando que o site atende a todos os requisitos estabelecidos.
 
 ## Marcos
+Início do Projeto e Aprovação do TAP - 23/10/2025
+Desenvolver header - 24/10/2025
+Desenvolver Seções - 27/10/2025
+Começar a desenvolver CSS e finalizar - 28/10/2025
+Revisar o site - 29/10/2025
+Finalizar e Publicar no Git-pages - 30/10/2025
 
+## Possíveis riscos
 
+## Fluxo de caixa de projeto
+
+## Media salarial por hora
 
 
 
