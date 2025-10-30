@@ -53,18 +53,18 @@ Restrição de tecnologias: o desenvolvimento deverá ser realizado exclusivamen
 **Plano de testes:** documento que apresenta os dados dos testes realizados e o respectivo relatório final, comprovando que o site atende a todos os requisitos estabelecidos.
 
 ## Marcos
-Início do Projeto e Aprovação do TAP - 23/10/2025
-Desenvolver header - 24/10/2025
-Desenvolver Seções - 27/10/2025
-Começar a desenvolver CSS e finalizar - 28/10/2025
-Revisar o site - 29/10/2025
-Finalizar e Publicar no Git-pages - 30/10/2025
+> Início do Projeto e Aprovação do TAP - 23/10/2025
+> Desenvolver header - 24/10/2025
+> Desenvolver Seções - 27/10/2025
+> Começar a desenvolver CSS e finalizar - 28/10/2025
+> Revisar o site - 29/10/2025
+> Finalizar e Publicar no Git-pages - 30/10/2025
 
-## Possíveis riscos
+## Possíveis riscos:
+Não ter empresas ou pessoas interessadas, não ter visualizações no meu portfolio, as informações não serem claras o suficiente ou atrativas
 
 ## Fluxo de caixa de projeto
-
-## Media salarial por hora
+Valor de horas de trabalho de um Dev Junior: R$40, estimando-se que este site foi desenvolvido trabalhando 4 horas por dia, durante 5 dias: R$800.
 
 
 
